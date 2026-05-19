@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Lançador de Aulas e Notas para o SUAP</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #2d3a4a;
+      background: #f5f6fa;
+    }
+
+    header {
+      background: #1f5c99;
+      color: #fff;
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+
+    section {
+      background: #fff;
+      border-radius: 10px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.07);
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1f5c99;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e8f0f8;
+    }
+
+    p { margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    ul li { margin-bottom: 6px; }
+
+    .highlight {
+      background: #edfaf4;
+      border-left: 4px solid #2e9e6b;
+      padding: 14px 18px;
+      border-radius: 0 6px 6px 0;
+      font-weight: 600;
+      color: #1e6e45;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #8a9ab0;
+      padding: 20px;
+    }
+
+    a { color: #1f5c99; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Política de Privacidade</h1>
+  <p>Lançador de Aulas e Notas para o SUAP</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Resumo</h2>
+    <div class="highlight">
+      Esta extensão não coleta, armazena, transmite nem compartilha nenhum dado pessoal.
+      Todo o processamento ocorre localmente no seu dispositivo.
+    </div>
+    <p>
+      O <strong>Lançador de Aulas e Notas para o SUAP</strong> é uma extensão de navegador
+      desenvolvida para professores dos Institutos Federais brasileiros. Ela automatiza o
+      preenchimento de dados no sistema SUAP a partir de planilhas <code>.xlsx</code>
+      selecionadas pelo próprio usuário.
+    </p>
+  </section>
+
+  <section>
+    <h2>Dados que a extensão acessa</h2>
+    <p>A extensão acessa apenas:</p>
+    <ul>
+      <li>
+        <strong>Arquivo de planilha selecionado pelo usuário</strong> — lido localmente pelo
+        navegador via <code>FileReader</code>, usando a biblioteca SheetJS. O arquivo
+        nunca é enviado a nenhum servidor.
+      </li>
+      <li>
+        <strong>Conteúdo da aba ativa do SUAP</strong> — lido e modificado apenas para
+        preencher automaticamente os campos do diário de classe. Nenhum dado da página é
+        extraído ou transmitido.
+      </li>
+      <li>
+        <strong>Session Storage do navegador</strong> — usado exclusivamente para restaurar
+        o estado da planilha após recarregamentos de página dentro da mesma sessão.
+        Os dados são apagados ao fechar o navegador.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>O que a extensão NÃO faz</h2>
+    <ul>
+      <li>Não coleta dados pessoais de alunos, professores ou instituições.</li>
+      <li>Não envia nenhuma informação a servidores externos.</li>
+      <li>Não utiliza cookies, rastreadores ou serviços de análise.</li>
+      <li>Não acessa outras abas ou sites além do SUAP (<code>suap.ifpi.edu.br</code>).</li>
+      <li>Não armazena dados após o encerramento da sessão do navegador.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Permissões utilizadas</h2>
+    <p>A extensão solicita apenas a permissão <code>activeTab</code>, que permite interagir
+    com a aba atualmente aberta. Não são solicitadas permissões de acesso a histórico,
+    localização, câmera, microfone ou qualquer outro recurso sensível.</p>
+  </section>
+
+  <section>
+    <h2>Bibliotecas de terceiros</h2>
+    <p>
+      A extensão utiliza a biblioteca <a href="https://sheetjs.com/" target="_blank" rel="noopener">SheetJS (xlsx)</a>
+      para leitura local de arquivos de planilha. Essa biblioteca opera inteiramente no
+      navegador e não realiza comunicação com servidores externos.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <p>
+      Em caso de dúvidas sobre esta política, entre em contato com o desenvolvedor:<br>
+      <strong>Jonathas Jivago</strong> —
+      <a href="mailto:profjjivago@gmail.com">profjjivago@gmail.com</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Última atualização: maio de 2026</p>
+</footer>
+
+</body>
+</html>
